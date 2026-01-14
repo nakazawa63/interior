@@ -703,7 +703,7 @@ textarea {
     margin-right: 12px;
 }
 
-.radio__custom::before {
+.checkbox__custom::before {
     content: "";
     width: 22px;
     height: 22px;
