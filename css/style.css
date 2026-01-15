@@ -35,6 +35,7 @@ a:hover {
     display: flex;
     align-items: flex-start;
     gap: 16px;
+    margin-bottom: 60px;
 }
 
 .title_square-pc {
@@ -50,7 +51,6 @@ a:hover {
     font-weight: 400;
     font-size: 36px;
     color: #333;
-    margin-bottom: 60px;
 }
 
 .features__content-text,
@@ -91,9 +91,12 @@ a:hover {
         display: block;
     }
 
+    .section-title__wrap {
+        margin-bottom: 35px;
+    }
+
     .section-title {
         font-size: 24px;
-        margin-bottom: 35px;
     }
 
     .button {
@@ -207,8 +210,8 @@ a:hover {
 /* フューチャー */
 
 #features {
-    padding: 0 163px 0 162px;
-    margin-bottom: 180px;
+    max-width: 1115px;
+    margin: 0 auto 180px auto;
 }
 
 #features .section-title__wrap {
@@ -223,6 +226,7 @@ a:hover {
 
 .features__content-image {
     margin-bottom: 10px;
+    max-width: 345px;
 }
 
 .features__content-title {
@@ -246,13 +250,18 @@ a:hover {
         flex-wrap: wrap;
         gap: 40px;
     }
+
+    .features__content-image {
+        margin-bottom: 10px;
+        max-width: 100%;
+    }
 }
 
 /* プロダクト */
 
 #products {
-    padding: 0 230px;
-    margin-bottom: 70px;
+    max-width: 980px;
+    margin: 0 auto 70px auto;
 }
 
 .products__wrap {
@@ -276,6 +285,7 @@ a:hover {
 
 .products__content-image {
     margin-bottom: 13px;
+    max-width: 300px;
 }
 
 .products__content-title {
@@ -325,6 +335,10 @@ a:hover {
         column-gap: 0;
     }
 
+    .products__content-image {
+        max-width: 100%;
+    }
+
     .products__content-sp-none {
         display: none;
     }
@@ -351,8 +365,8 @@ a:hover {
 /* 丁寧 */
 
 .polite {
-    padding: 110px 120px;
     background-color: #E7DDD3;
+    padding: 110px 0;
     margin-bottom: 70px;
 }
 
@@ -360,6 +374,8 @@ a:hover {
     display: flex;
     align-items: center;
     gap: 80px;
+    max-width: 1200px;
+    margin: 0 auto 70px auto;
 }
 
 .polite__content-title {
@@ -415,8 +431,8 @@ a:hover {
 /* ニュース */
 
 #news {
-    padding: 0 120px;
-    margin-bottom: 180px;
+    max-width: 1200px;
+    margin: 0 auto 180px auto;
 }
 
 .news__wrap {
@@ -522,17 +538,14 @@ a:hover {
         margin-bottom: 40px;
     }
 
-    .gallery__images-wrap {
-        width: 100%;
-        display: flex;
-        gap: 19px;
-        overflow-x: auto;
-        scroll-snap-type: x mandatory;
-        margin-bottom: 74px;
+    .gallery__images {
+        flex: 0 0 100%;
+        scroll-snap-align: center;
     }
 
     .gallery__images img {
         width: 100%;
+        display: block;
     }
 
     #gallery .button {
@@ -612,11 +625,10 @@ a:hover {
 }
 
 .from-wrap {
-    display: grid;
-    grid-template-columns: auto 1fr;
+    display: flex;
     align-items: center;
+    justify-content: space-between;
     margin-bottom: 26px;
-    gap: 66px;
 }
 
 .label {
@@ -625,12 +637,11 @@ a:hover {
     font-weight: 400;
     font-size: 18px;
     color: #333;
+    display: flex;
+    align-items: center;
 }
 
-.required-first,
-.required-second,
-.required-third,
-.required-force {
+.required {
     background: #333;
     color: #fff;
     font-family: "Hiragino Mincho Pro", sans-serif;
@@ -640,26 +651,10 @@ a:hover {
     margin-left: 10px;
 }
 
-.required-first {
-    margin-right: 136px;
-}
-
-.required-second {
-    margin-right: 118px;
-}
-
-.required-third {
-    margin-right: 65px;
-}
-
-.required-force {
-    margin-right: 46px;
-}
-
 input[type="text"],
 input[type="email"],
 textarea {
-    width: 100%;
+    width: 360px;
     padding: 10px 12px;
     background-color: #fff;
     font-family: "Hiragino Mincho Pro", sans-serif;
@@ -754,7 +749,7 @@ button {
     color: #333;
 }
 
-button:hover{
+button:hover {
     background-color: #887260;
     color: #fff;
 }
@@ -781,7 +776,7 @@ button:hover{
     }
 
     .from-wrap {
-        grid-template-columns: 1fr;
+        flex-wrap: wrap;
         margin-bottom: 20px;
         gap: 10px;
     }
@@ -790,11 +785,14 @@ button:hover{
         font-size: 16px;
     }
 
-    .required-first,
-    .required-second,
-    .required-third,
-    .required-force {
+    .required {
         font-weight: 300;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    textarea {
+        width: 100%;
     }
 
     .privacy {
